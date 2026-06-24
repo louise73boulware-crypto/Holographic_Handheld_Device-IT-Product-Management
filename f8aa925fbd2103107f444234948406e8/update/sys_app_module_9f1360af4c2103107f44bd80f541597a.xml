@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="HHD">c1a16c2f4c2103107f44bd80f541593b</application>
+        <assessment/>
+        <device_type/>
+        <filter table="x_snpi_hhd_hhd_table">prototype_evangelist=6816f79cc0a8016401c5a33be04be441^EQ<item display_table="sys_user" display_value="System Administrator" endquery="false" field="prototype_evangelist" goto="false" newquery="false" operator="=" or="false" value="6816f79cc0a8016401c5a33be04be441"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>My HHD Requests</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_snpi_hhd_hhd_table</name>
+        <order>200</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 02:21:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9f1360af4c2103107f44bd80f541597a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>My HHD Requests</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
+        <sys_update_name>sys_app_module_9f1360af4c2103107f44bd80f541597a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 02:21:13</sys_updated_on>
+        <timeline_page/>
+        <title>My HHD Requests</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

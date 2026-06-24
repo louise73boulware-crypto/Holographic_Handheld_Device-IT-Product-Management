@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="hhd_identifier" label="HHD Identifier" language="en" table="x_snpi_hhd_hhd_table">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>hhd_identifier</element>
+            <help/>
+            <hint/>
+            <label>HHD Identifier</label>
+            <language>en</language>
+            <name>x_snpi_hhd_hhd_table</name>
+            <plural>HHD Identifiers</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-23 18:03:23</sys_created_on>
+            <sys_id>6cc1fedfbd6103107f44423494840636</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>HHD Identifier</sys_name>
+            <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
+            <sys_update_name>sys_documentation_x_snpi_hhd_hhd_table_hhd_identifier_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-23 18:03:23</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="prototype_evangelist" label="Prototype Evangelist" language="en" table="x_snpi_hhd_hhd_table">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>prototype_evangelist</element>
+            <help/>
+            <hint/>
+            <label>Prototype Evangelist</label>
+            <language>en</language>
+            <name>x_snpi_hhd_hhd_table</name>
+            <plural>Prototype Evangelists</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-23 18:03:23</sys_created_on>
+            <sys_id>60c1fedfbd6103107f4442349484062d</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_name>Prototype Evangelist</sys_name>
+            <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
+            <sys_update_name>sys_documentation_x_snpi_hhd_hhd_table_prototype_evangelist_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-24 02:07:57</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
