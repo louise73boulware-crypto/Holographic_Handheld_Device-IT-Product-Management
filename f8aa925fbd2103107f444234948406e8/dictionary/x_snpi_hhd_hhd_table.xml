@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="d8c1fedfbd6103107f4442349484060c" label="HHD Table" max_length="40" name="x_snpi_hhd_hhd_table" type="collection">
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false,gs.getUserID()=true" label="Prototype Evangelist" max_length="32" name="prototype_evangelist" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Unlock Code" max_length="40" name="unlock_code" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="State" max_length="40" name="state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Missing" sequence="2" value="Missing"/>
+                <element inactive_on_update="false" label="In stock" sequence="0" value="In stock"/>
+                <element inactive_on_update="false" label="On order" sequence="5" value="On order"/>
+                <element inactive_on_update="false" label="In transit" sequence="4" value="In transit"/>
+                <element inactive_on_update="false" label="In maintenance" sequence="3" value="In maintenance"/>
+                <element inactive_on_update="false" label="Retired" sequence="6" value="Retired"/>
+                <element inactive_on_update="false" label="In use" sequence="1" value="In use"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="System Name" max_length="40" name="system_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Active until" max_length="40" name="active_until" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="HHD Identifier" max_length="40" name="hhd_identifier" type="integer"/>
+        <index name="index">
+            <element name="prototype_evangelist"/>
+        </index>
+    </element>
+</database>
