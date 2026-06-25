@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
     <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
-        <dependency display_value="System Import Sets" source="com.glide.system_import_set">f76433a2440103107f44e4ff76a86161</dependency>
+        <dependency display_value="System Import Sets" source="com.glide.system_import_set">1b6be606183232108bb255f46a373a90</dependency>
         <min_version>1.0.0</min_version>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-23 17:09:59</sys_created_on>

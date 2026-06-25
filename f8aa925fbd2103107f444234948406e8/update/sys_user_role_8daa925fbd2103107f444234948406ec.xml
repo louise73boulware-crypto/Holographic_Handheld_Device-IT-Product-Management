@@ -4,6 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>Default admin role</description>
         <elevated_privilege>false</elevated_privilege>
+        <federated_id>Q2U1W442mA80XzbGY31weoTKKxLPjPO8XwNnxioirkk=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_snpi_hhd.admin</name>

@@ -3,6 +3,7 @@
         <access>public</access>
         <acls/>
         <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
         <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=835000,viewActivatedIn=diagramming</attributes>
         <authored_on_release_version>28100</authored_on_release_version>
@@ -36,7 +37,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>fd5b34a34ca103107f44bd80f54159df</sys_id>
-        <sys_mod_count>13</sys_mod_count>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Email Prototype Evangelist on assign</sys_name>
         <sys_overrides/>
         <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
@@ -44,11 +45,11 @@
         <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
         <sys_update_name>sys_hub_flow_fd5b34a34ca103107f44bd80f54159df</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-24 04:18:26</sys_updated_on>
+        <sys_updated_on>2026-06-24 14:13:34</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
-        <version_record display_value="Created 2026-06-24 04:18:26">1e8eb0674ca103107f44bd80f5415947</version_record>
+        <version_record/>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=fd5b34a34ca103107f44bd80f54159df"/>
     <sys_variable_value action="delete_multiple" query="document_key=fd5b34a34ca103107f44bd80f54159df"/>
@@ -84,6 +85,7 @@
         <active>true</active>
         <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
         <identifier>fd5b34a34ca103107f44bd80f54159df</identifier>
+        <identifier_type/>
         <runner>FDTriggerRunner</runner>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-24 04:18:25</sys_created_on>
@@ -157,6 +159,7 @@
         <order>100</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -241,6 +244,7 @@
         <order>100</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -325,6 +329,7 @@
         <order>101</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -391,7 +396,7 @@
         <action_type_parent/>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
         <display_text/>
         <flow display_value="Email Prototype Evangelist on assign">fd5b34a34ca103107f44bd80f54159df</flow>
         <generation_source/>
@@ -401,13 +406,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-24 04:08:48</sys_created_on>
         <sys_id>915c38a34ca103107f44bd80f54159ae</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>4</sys_mod_count>
         <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-24 04:18:23</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-06-24 14:13:53</sys_updated_on>
         <ui_id>de25158e-58b6-4cb9-87c3-7ced64f32683</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1Z3W7bNhR+FULXtqtYthOnV12yoAHWH7Reh6EpBIqkbK60qJJUEi8IsPs9woA93J5khxRly7HjKL9LMV/ZPOQ5/A7Pdw5F8vNFwGmwH/SHe+EgSXt4N4y6URjudYfDJBqm4d7uMNyhOGgFGZ4yGIknsZHQPMWisO2LiwPFsGEUSYV+zqn9G+90SKEUy0wnV9JIM8tZzE5xNmaCa9NhU8zF5SUCM5TrXODZp4exRiZcUBgZ7H/+0gpyrACzYSrYv7jS5WwInDABk340imdjUG+6FJXiSK6ui7UMTV3ZlIpaAFErYOeGZZTBHCkWmrWCKc7AQalmwb5RBQjAdfouE7PaiHPNfwd7e2EY2v6UgQvEThDUmrFfxVJMJpIT9i43XGalxOBEeB0iRTHN3paY7fqzFBfCVOsPkkKDPZZbqJmZI0k/TuTZh2rCI545r3ynkASLeQsb8D0pDNN23ZlgUzAUT3Gew4rEEMJT7pQBy7QzFtDopEKewaSaj7MOJhZ4B1YGd45AfujEn7Di1os3YAaULXDBp9wFN7CrF1y6BYm/FRZK6Zp3Ii7XAQZoonhuXsEMp8zjvWz5FAgHgyQZJP3daBH3IUnpbpIO8C6JFqE+A1aqKVZfY0e9WjLsrDLaYbsrM0eg/OLIwqzY2QBlpXycEVFQhn6p4G7ywNM2kVIwnC14293MWy9ZIe6EW+4EJQmRkQjCJmYIo/nMVmgmDDkA8A8bxDXSNsvRSCLuwdc0WmgmCzQttIFhBnoMVmP4oxgBsJ2gli69J0kWH1ovPVwb9+8im+6bOjt0U8lkg6UqmRBSy5jVhHmgMt4AU6X4w8HBGoTXFPL+3RJiW8mfrpL3Noae0EWwy9LxOHQ8lKSw64WODytONgA2r/xlbftQAbwK2LOT+kliThcUDe9Vs19pLQmHoqtr9fmMmwlU3DWlNuousxkKN3d8W8/q40X3w7K7/IK6M7kJbHsqvkI0X8P/m6LrFiN2cb+B73gjrdLucnGTdFYj/EkRhhHJkcXaNjybTQlTUpoEFuur66QnwUk5jL1mQkhUqugcZ4gIrHU1ypqIITusBzkX4iRA2swEm/eXJNiHvV3wjL2EfiIz4Cl843PnbTXSuQfdDpQ15dBWvRcXKY2NwplOpZruJ8N+2u92o3ZEBlG7h9OwjcNev81IP6LhHsZhn11eVi5sBg9TIYQJYbnRiynitMhcRDVgAqCWVeeVYvjEbvhIMW04rUwdgug92D+mTdx0UNoes/vFEA51k6rV0k0GAbhzMwcKH5SG5+0FWHdQcsKRzK8O86iqsSPFx2OmUNsXQrR6OnR07A7G5iWqBi0k76vzIvpxfl6sdR9xBW2bG4380vDBaaqRDaCVxl5Yaw2sY6XkWfP4uY2iTSDdzG2Vlmb65++/rsFZE3Q6nWeG6HZrC3W1sl6L+V0ngU3DwKlmQenVShGnmGDK4iZZbQtIHfG11lAma0XJnqg4kCxAdl8pF7Iy8Q52EjQfiio7KOfkK3AWhKgBfyEQvhP+rUslEDdPobLqt8uNrM0h09dorN8wMum2C0+PP/5sHLkyUreLbk3QQr/KQqH5rZM9oXILEvZGnxAv8nLo6oej31kfZ+d8mM3s2ewV2+K7Lb7fZ/H9n9e8ux2NX4/e/FSdiRscXub3NOXRZeUs48/CEzMVi0Pw7j3vaQb9fjTYXtTUL2ryM9qlSua59+1BLmt2Nj+39BYBrx2IH+XCZmTto7el/abYlpSvwer5uSTzLN2511XNaMKWL8GR8TBq141bDtc5zHVcstH75ia/N4n7my+byVLV0kXyGyOmRuIrFVexbwWc79EEa5Qw+JKHHQV8YXSV7LfQfJC30Zv9nCvOvVzn+TWX64PtK+lzetehG+sfC5eC+zTPOg0gVYpXXnU2Per0to86z/VR58u/UrQZHqMiAAA=</values>
+        <values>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</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=915c38a34ca103107f44bd80f54159ae"/>
     <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=fd5b34a34ca103107f44bd80f54159df"/>
@@ -444,11 +449,11 @@
         <sys_created_on>2026-06-24 04:04:29</sys_created_on>
         <sys_id>0a5b34a34ca103107f44bd80f54159e7</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Record</sys_name>
         <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
         <sys_policy/>
         <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_fd5b34a34ca103107f44bd80f54159df_current_en</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-06-24 04:04:29</sys_updated_on>
         <url/>
@@ -467,11 +472,11 @@
         <sys_created_on>2026-06-24 04:04:29</sys_created_on>
         <sys_id>465b34a34ca103107f44bd80f54159e5</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
         <sys_policy/>
         <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_fd5b34a34ca103107f44bd80f54159df_table_name_en</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-06-24 04:04:29</sys_updated_on>
         <url/>
@@ -490,11 +495,11 @@
         <sys_created_on>2026-06-24 04:04:29</sys_created_on>
         <sys_id>825b34a34ca103107f44bd80f54159ea</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Changed Fields</sys_name>
         <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
         <sys_policy/>
         <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_fd5b34a34ca103107f44bd80f54159df_changed_fields_en</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-06-24 04:04:29</sys_updated_on>
         <url/>
@@ -506,6 +511,7 @@
         <access>public</access>
         <acls/>
         <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
         <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=diagramming</attributes>
         <authored_on_release_version>28100</authored_on_release_version>
@@ -610,6 +616,7 @@
         <order>100</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -694,6 +701,7 @@
         <order>100</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -778,6 +786,7 @@
         <order>101</order>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -897,11 +906,11 @@
         <sys_created_on>2026-06-24 04:18:24</sys_created_on>
         <sys_id>3d8eb0674ca103107f44bd80f541592c</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
         <sys_policy/>
         <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_b58eb0674ca103107f44bd80f5415919_table_name_en</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-06-24 04:18:24</sys_updated_on>
         <url/>
@@ -920,11 +929,11 @@
         <sys_created_on>2026-06-24 04:18:24</sys_created_on>
         <sys_id>b98eb0674ca103107f44bd80f5415921</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Record</sys_name>
         <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
         <sys_policy/>
         <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_b58eb0674ca103107f44bd80f5415919_current_en</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-06-24 04:18:24</sys_updated_on>
         <url/>
@@ -943,11 +952,11 @@
         <sys_created_on>2026-06-24 04:18:24</sys_created_on>
         <sys_id>f18eb0674ca103107f44bd80f5415927</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Changed Fields</sys_name>
         <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
         <sys_policy/>
         <sys_scope display_value="HHD">f8aa925fbd2103107f444234948406e8</sys_scope>
-        <sys_update_name/>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_b58eb0674ca103107f44bd80f5415919_changed_fields_en</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-06-24 04:18:24</sys_updated_on>
         <url/>
@@ -958,15 +967,15 @@
     <sys_hub_flow action="UPDATE">
         <sys_id>fd5b34a34ca103107f44bd80f54159df</sys_id>
         <latest_snapshot>b58eb0674ca103107f44bd80f5415919</latest_snapshot>
-        <compiler_build/>
+        <compiler_build>glide-australia-02-11-2026__patch1-03-23-2026_03-31-2026_1137.zip</compiler_build>
         <version_record/>
     </sys_hub_flow>
     <sys_flow_trigger_plan action="delete_multiple" query="plan_id=fd5b34a34ca103107f44bd80f54159df^sys_idNOT INce8eb0674ca103107f44bd80f5415935"/>
     <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
         <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
-        <plan/>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"ce8eb0674ca103107f44bd80f5415935","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
         <plan_id>fd5b34a34ca103107f44bd80f54159df</plan_id>
-        <snapshot>b58eb0674ca103107f44bd80f5415919</snapshot>
+        <snapshot>d8d60327c3edc75068b498fdd4013192</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-24 04:18:25</sys_created_on>
         <sys_domain>global</sys_domain>

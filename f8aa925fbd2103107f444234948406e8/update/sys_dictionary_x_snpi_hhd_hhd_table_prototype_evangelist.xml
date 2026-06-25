@@ -2,7 +2,7 @@
     <sys_dictionary action="INSERT_OR_UPDATE" element="prototype_evangelist" table="x_snpi_hhd_hhd_table">
         <active>true</active>
         <array>false</array>
-        <attributes>encode_utf8=false,gs.getUserID()=true</attributes>
+        <attributes>edge_encryption_enabled=true,encode_utf8=false,gs.getUserID()=true</attributes>
         <audit>false</audit>
         <calculation/>
         <choice>0</choice>
@@ -34,6 +34,7 @@
         <next_element/>
         <primary>false</primary>
         <read_only>false</read_only>
+        <read_only_option/>
         <read_roles/>
         <reference display_value="" name="sys_user">sys_user</reference>
         <reference_cascade_rule/>
@@ -47,7 +48,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-23 18:03:22</sys_created_on>
-        <sys_id>20c1fedfbd6103107f4442349484062b</sys_id>
         <sys_name>Prototype Evangelist</sys_name>
         <sys_package display_value="HHD" source="x_snpi_hhd">f8aa925fbd2103107f444234948406e8</sys_package>
         <sys_policy/>
